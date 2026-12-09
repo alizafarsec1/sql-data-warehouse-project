@@ -86,5 +86,5 @@ This project is licensed under the MIT License. You are free to use, modify, and
 🌟 About Me
 Hi, I'm Ali Zafar — a Data Engineering and SQL enthusiast passionate about building end-to-end ETL pipelines, scalable data warehouses, and clean analytical data models using SQL Server and Python.
 
-GitHub: https://github.com/alizafarsec1
-LinkedIn: https://www.linkedin.com/in/ali-zafar-sec1/
+- **GitHub:** [@alizafarsec1](https://github.com/alizafarsec1)
+- **LinkedIn:** [Ali Zafar](https://www.linkedin.com/in/ali-zafar-sec1)
