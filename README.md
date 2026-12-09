@@ -73,7 +73,7 @@ Objective
 Develop SQL-based analytics to deliver detailed insights into:
 
 Customer Behavior
-
+github.com/alizafarsec1/sql-data-warehouse-project/edit/main/README.md
 Product Performance
 
 Sales Trends
