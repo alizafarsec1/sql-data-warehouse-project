@@ -6,6 +6,7 @@ This project demonstrates a comprehensive data warehousing and analytics solutio
 You take raw files from two systems, a CRM and an ERP, and build one data warehouse in SQL Server. At the end, the data is clean and ready for analysis.
 
 ---
+[LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
 
 ## 📂 Repository Structure
 
