@@ -22,6 +22,7 @@ sql-data-warehouse-project/
 │   ├── silver/             # Cleans, standardizes, and prepares the data
 │   └── gold/               # Builds star schema views/tables for analysis
 └── 04_tests/               # Data quality and validation checks for Silver and Gold
+```
  
 
 ##🏗️ Data Architecture
@@ -85,6 +86,7 @@ These insights empower stakeholders with key business metrics, enabling strategi
 This project is licensed under the MIT License. You are free to use, modify, and share this project with proper attribution.
 
 🌟 About Me
-Hi, I'm Ali Zafar — a Data Engineering and SQL enthusiast passionate about building end-to-end ETL pipelines, scalable data warehouses, and clean analytical data models using SQL Server and Python.
+Hi, I'm Ali Zafar — a Data Engineering and SQL enthusiast passionate about building end-to-end ETL pipelines, scalable data warehouses, and clean analytical data models using SQL Server and Python. 
 
-[LinkedIn](https://www.linkedin.com/in/ali-zafar-sec1/) | [GitHub](https://github.com/alizafarsec1)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/ali-zafar-sec1/)
+[![GitHub](https://shields.io)](https://github.com/alizafarsec1)
