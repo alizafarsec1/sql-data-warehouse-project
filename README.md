@@ -23,7 +23,7 @@ sql-data-warehouse-project/
 └── 04_tests/               # Data quality and validation checks for Silver and Gold
  
 
-🏗️ Data Architecture
+##🏗️ Data Architecture
 The data architecture for this project follows Medallion Architecture with Bronze, Silver, and Gold layers:
 
 Bronze Layer: Stores raw data as-is from the source systems. Data is ingested from CSV files into the SQL Server database.
@@ -32,7 +32,7 @@ Silver Layer: Includes data cleansing, standardization, and normalization proces
 
 Gold Layer: Houses business-ready data modeled into a star schema required for reporting and analytics.
 
-📖 Project Overview
+##📖 Project Overview
 In this project, you:
 
 Design the Architecture: Build a modern data warehouse with three layers—Bronze, Silver, and Gold.
@@ -43,14 +43,14 @@ Model the Data: Create dimension and fact views (dim_customers, dim_products, fa
 
 Analyze the Data: Answer business questions and generate insights using SQL queries.
 
-🛠️ Tools & Technologies
+##🛠️ Tools & Technologies
 SQL Server & SSMS: Database engine and management interface for querying and ETL execution.
 
 Git & GitHub: Version control and portfolio repository hosting.
 
 Draw.io: Used for designing the high-level architecture, data flow, and star schema diagrams.
 
-🚀 Project Requirements
+##🚀 Project Requirements
 Building the Data Warehouse (Data Engineering)
 Objective
 Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
@@ -68,7 +68,7 @@ Documentation: Provide clear documentation of the data model to support both bus
 
 (For more details, refer to 02_docs/requirements.md.)
 
-BI: Analytics & Reporting (Data Analysis)
+##BI: Analytics & Reporting (Data Analysis)
 Objective
 Develop SQL-based analytics to deliver detailed insights into:
 
