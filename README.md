@@ -6,7 +6,7 @@ This project demonstrates a comprehensive data warehousing and analytics solutio
 You take raw files from two systems, a CRM and an ERP, and build one data warehouse in SQL Server. At the end, the data is clean and ready for analysis.
 
 ---
-[LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
+[LinkedIn](https://www.linkedin.com/in/ali-zafar-sec1/) | [GitHub](https://github.com/alizafarsec1)
 
 ## 📂 Repository Structure
 
@@ -87,5 +87,4 @@ This project is licensed under the MIT License. You are free to use, modify, and
 🌟 About Me
 Hi, I'm Ali Zafar — a Data Engineering and SQL enthusiast passionate about building end-to-end ETL pipelines, scalable data warehouses, and clean analytical data models using SQL Server and Python.
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/ali-zafar-sec1/)
-[![GitHub](https://shields.io)]([https://github.com](https://github.com/alizafarsec1))
+[LinkedIn](https://www.linkedin.com/in/ali-zafar-sec1/) | [GitHub](https://github.com/alizafarsec1)
