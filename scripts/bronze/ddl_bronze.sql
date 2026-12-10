@@ -68,7 +68,7 @@ GO
 
 --Create the cust_az12 Table
 IF OBJECT_ID ('bronze.erp_cust_az12', 'U') IS NOT NULL
-	DROP TABLE bbronze.erp_cust_az12;
+	DROP TABLE bronze.erp_cust_az12;
 CREATE TABLE bronze.erp_cust_az12 (
 	cid		VARCHAR(50),
 	bdate	DATE,
