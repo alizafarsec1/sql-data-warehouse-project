@@ -77,8 +77,8 @@ CREATE TABLE bronze.erp_cust_az12 (
 GO
 
 --Create The px_cat_g1v2 Table
-IF OBJECT_ID ('bronze.erp_pc_cat_g1v2', 'U') IS NOT NULL
-	DROP TABLE bronze.erp_pc_cat_g1v2;
+IF OBJECT_ID ('bronze.erp_px_cat_g1v2', 'U') IS NOT NULL
+	DROP TABLE bronze.erp_px_cat_g1v2;
 CREATE TABLE bronze.erp_px_cat_g1v2 (
 	id				VARCHAR(50),
 	cat				VARCHAR(50),
