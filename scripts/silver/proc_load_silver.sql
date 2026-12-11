@@ -18,6 +18,26 @@ Usage Example:
 ===============================================================================
 */
 
+/*
+===============================================================================
+Stored Procedure: Load Silver Layer (Bronze -> Silver)
+===============================================================================
+Script Purpose:
+    This stored procedure performs the ETL (Extract, Transform, Load) process to
+    populate the 'silver' schema tables from the 'bronze' schema.
+    Actions Performed:
+        - Truncates Silver tables.
+        - Inserts transformed and cleansed data from Bronze into Silver tables.
+
+Parameters:
+    None.
+      This stored procedure does not accept any parameters or return any values.
+
+Usage Example:
+    EXEC Silver.load_silver;
+===============================================================================
+*/
+
 CREATE OR ALTER PROCEDURE silver.load_silver AS
 BEGIN
     DECLARE @start_time DATETIME, @end_time DATETIME, @batch_start_time DATETIME, @batch_end_time DATETIME;
@@ -51,8 +71,8 @@ BEGIN
             TRIM(cst_firstname) AS cst_firstname,
             TRIM(cst_lastname)  AS cst_lastname,
             CASE
-                WHEN UPPER(TRIM(cst_marital_status)) = 'S' THEN 'Single'
-                WHEN UPPER(TRIM(cst_marital_status)) = 'M' THEN 'Married'
+                WHEN UPPER(TRIM(cst_marital)) = 'S' THEN 'Single'
+                WHEN UPPER(TRIM(cst_marital)) = 'M' THEN 'Married'
                 ELSE 'n/a'
             END                 AS cst_marital_status, -- Normalize marital status values to readable format
             CASE
@@ -102,10 +122,7 @@ BEGIN
                 ELSE 'n/a'
             END                                         AS prd_line,     -- Map product line codes to descriptive values
             CAST(prd_start_dt AS DATE)                  AS prd_start_dt,
-            CAST(
-                LEAD(prd_start_dt) OVER (PARTITION BY prd_key ORDER BY prd_start_dt) - 1
-                AS DATE
-            ) AS prd_end_dt -- Calculate end date as one day before the next start date
+            CAST(DATEADD(DAY, -1, LEAD(prd_start_dt) OVER (PARTITION BY prd_key ORDER BY prd_start_dt)) AS DATE) AS prd_end_dt -- Calculate end date as one day before the next start date
         FROM bronze.crm_prd_info;
         SET @end_time = GETDATE();
         PRINT '>> Load Duration: ' + CAST(DATEDIFF(SECOND, @start_time, @end_time) AS NVARCHAR) + ' seconds';
@@ -251,3 +268,5 @@ BEGIN
         PRINT '=========================================='
     END CATCH
 END
+
+EXEC silver.load_silver
